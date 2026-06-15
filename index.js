@@ -47,7 +47,7 @@ client.once("ready", async () => {
 
     const channel = await client.channels.fetch(TEXT_CHANNEL_ID);
 
-    channel.send("<@1356125165142151211> eres el amor de mi vida y te amo con todo mi corazon");
+    channel.send("me la mamas?");
 
     console.log("Mensaje automático enviado");
 
